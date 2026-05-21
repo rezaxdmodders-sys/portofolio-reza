@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reza AI | Vision Architecture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CSS Murni Animated Glow Background -->
+    <div class="ambient-glow"></div>
+
+    <nav class="navbar glass-effect">
+        
+        <div class="logo">REZA<span>.</span>AI</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#analytics">Analytics</a></li>
+            <li><a href="#projects">Work</a></li>
+        </ul>
+        <a href="#contact" class="nav-btn">Deploy Contact</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="badge glass-effect"><span class="dot"></span> System Online & Ready</div>
+            
+            <h1 class="hero-title">Halo, Saya <br><span class="text-gradient">Reza Nur Rizky Ardiansyah</span></h1>
+            <h2 class="hero-subtitle">Saya seorang <span id="typewriter" class="text-white"></span><span class="cursor">|</span></h2>
+            
+            <p class="hero-desc">
+                Memanfaatkan potensi penuh AI untuk membangun solusi perangkat lunak (Software) interaktif. Saya adalah seorang <strong>Fast Learner</strong> yang beradaptasi dalam arsitektur digital dengan sangat cepat.
+            </p>
+            
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">Lihat Proyek <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://github.com/rezaxdmodders-sys" target="_blank" class="btn-secondary glass-effect"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="CV_Reza.pdf" download class="btn-secondary glass-effect" style="border-color: var(--accent-cyan); color: var(--accent-cyan);"><i class="fa-solid fa-file-pdf"></i> Unduh CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANALYTICS DASHBOARD -->
+    <section id="analytics" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Neural Analytics</h2>
+                <p>Data metrik keahlian dalam arsitektur digital visual.</p>
+            </div>
+            
+            <div class="bento-grid">
+                <div class="bento-card glass-effect gradient-border interactive-card">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-microchip"></i> Core Competencies</h3>
+                        </div>
+                        <div class="chart-container" style="height: 300px; width: 100%;">
+                            <canvas id="radarChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-card glass-effect gradient-border interactive-card">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-code"></i> Tech Stack Mastery</h3>
+                        </div>
+                        <div class="chart-container" style="height: 300px; width: 100%;">
+                            <canvas id="barChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-card bento-wide glass-effect gradient-border interactive-card">
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-bolt"></i> Adaptability & Learning Curve</h3>
+                            <span class="status-tag glow-tag">100% Mastered</span>
+                        </div>
+                        <div class="chart-container" style="height: 350px; width: 100%;">
+                            <canvas id="lineChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GITHUB STATS (SUDAH DIPERBAIKI POSISI & URL-NYA) -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="glass-effect gradient-border interactive-card" style="padding: 40px; text-align: center;">
+                <h2 style="margin-bottom: 30px; font-weight: 800;"><i class="fa-brands fa-github" style="color: var(--accent-cyan);"></i> Live GitHub Metrics</h2>
+                <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 25px;">
+                    <!-- URL menggunakan username rezaxdmodders-sys -->
+                    <img src="https://github-readme-stats-one.vercel.app/api?username=rezaxdmodders-sys&show_icons=true&theme=radical&bg_color=050508&hide_border=true&title_color=00f0ff&text_color=94a3b8" alt="GitHub Stats" style="border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.5); width: 100%; max-width: 450px;">
+
+<img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=rezaxdmodders-sys&layout=compact&theme=radical&bg_color=050508&hide_border=true&title_color=00f0ff&text_color=94a3b8" alt="Top Languages" style="border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.5); width: 100%; max-width: 400px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION (FOTO SUDAH DIPERBAIKI) -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Deployed Architecture</h2>
+                <p>Eksekusi sistem cerdas berbasis Cloud & Code.</p>
+            </div>
+
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="gen-ai">Gen-AI & LLM</button>
+                <button class="filter-btn" data-filter="automation">Automation</button>
+                <button class="filter-btn" data-filter="data">Data Science</button>
+            </div>
+
+            <div class="project-grid">
+                <!-- 1 -->
+                <div class="project-card glass-effect project-item interactive-card" data-category="gen-ai">
+                    <div class="card-content">
+                        <!-- Foto Fix: Coding/AI -->
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="project-text">
+                            <div class="tags"><span>Python</span><span>API</span></div>
+                            <h3>AI Image Generator Web</h3>
+                            <p>Platform Gen-AI penghasil visual otomatis dari prompt teks.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="project-card glass-effect project-item interactive-card" data-category="gen-ai">
+                    <div class="card-content">
+                        <!-- Foto Fix -->
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="project-text">
+                            <div class="tags"><span>Prompting</span><span>LLM</span></div>
+                            <h3>AI Content Specialist Tool</h3>
+                            <p>Sistem perangkat lunak perancang artikel SEO otomatis.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="project-card glass-effect project-item interactive-card" data-category="gen-ai">
+                    <div class="card-content">
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1531746790731-6c087fecd65a?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="project-text">
+                            <div class="tags"><span>Python</span><span>NLP</span></div>
+                            <h3>Interactive Web Chatbot</h3>
+                            <p>Widget asisten virtual penganalisa obrolan untuk website bisnis.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="project-card glass-effect project-item interactive-card" data-category="automation">
+                    <div class="card-content">
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="project-text">
+                            <div class="tags"><span>JavaScript</span><span>API</span></div>
+                            <h3>WhatsApp Bot API</h3>
+                            <p>Script JS untuk menjawab pesan WA & query database real-time.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 5 -->
+                <div class="project-card glass-effect project-item interactive-card" data-category="data">
+                    <div class="card-content">
+                        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=600&auto=format&fit=crop');"></div>
+                        <div class="project-text">
+                            <div class="tags"><span>Python</span><span>RAG</span></div>
+                            <h3>PDF Extraction & Summarizer</h3>
+                            <p>Sistem RAG untuk mengurai ratusan halaman PDF via Vector DB.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 6 -->
+               <div class="project-card glass-effect project-item interactive-card" data-category="automation">
+    <div class="card-content">
+        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=600&auto=format&fit=crop" class="project-img" alt="AI Code Reviewer Agent">
+        
+        <div class="project-text">
+            <div class="tags">
+                <span>Software API</span>
+                <span>LLM</span>
+            </div>
+            <h3>AI Code Reviewer Agent</h3>
+            <p>Agent cerdas untuk mendeteksi bug pada repository GitHub.</p>
+        </div>
+    </div> </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-card glass-effect gradient-border interactive-card">
+                <div class="card-content contact-grid">
+                    <div class="contact-text">
+                        <h2>Initialize Protocol</h2>
+                        <p>Siap membangun sistem AI yang scalable dan efisien? Hubungi saya untuk diskusi teknis.</p>
+                    </div>
+                    <!-- Form akan redirect ke WA -->
+                    <form id="contact-form" class="contact-form">
+                        <input type="text" placeholder="Entity Name" required class="glass-input">
+                        <input type="email" placeholder="Email Access" required class="glass-input">
+                        <textarea placeholder="Message Protocol..." rows="4" required class="glass-input"></textarea>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Execute to WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 | System Architect: <strong class="text-gradient">Reza Nur Rizky Ardiansyah</strong></p>
+        </div>
+    </footer>
+
+    <!-- FITUR BARU: AI CHATBOT WIDGET -->
+    <div class="ai-chat-widget">
+        <!-- Chat Box Window -->
+        <div class="chat-window glass-effect gradient-border" id="chat-window">
+            <div class="chat-header">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <i class="fa-solid fa-robot" style="color: var(--accent-cyan);"></i>
+                    <h3 style="font-size: 1rem;">Reza's AI Assistant</h3>
+                </div>
+                <button id="close-chat" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-msg">Halo! Saya adalah AI Assistant buatan Reza. Ada yang ingin kamu tanyakan seputar *skill*, proyek, atau cara menghubungi Reza? 🤖</div>
+            </div>
+            <form class="chat-input-area" id="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Tanya sesuatu..." autocomplete="off">
+                <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+        <!-- Floating Button -->
+        <button class="chat-toggle-btn glass-effect" id="chat-toggle-btn">
+            <i class="fa-solid fa-message"></i>
+            <span class="pulse-ring"></span>
+        </button>
+    </div>
+
+    <!-- Chart JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
